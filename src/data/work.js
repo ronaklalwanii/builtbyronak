@@ -84,7 +84,7 @@ const shopify = SHOPIFY_STORES.map((s) => {
     images: s.images.map((i) => image(i, slug)),
     cover: { ...image(s.images[0], slug), position: '50% 0%' },
     href: `/work/${slug}`,
-    role: 'Design and build, The Hive Digital',
+    role: 'Design and build',
     live: s.live || '',
   }
 })
@@ -128,6 +128,7 @@ const studio = STUDIO_BUILDS.map((p) => {
     href: `/work/${p.slug}`,
     role: p.role,
     live: p.live || '',
+    demo: p.demo || null,
     tracks: p.tracks,
     study: { problem: p.problem, built: p.summary, outcome: p.outcome },
     outcome: p.outcome,

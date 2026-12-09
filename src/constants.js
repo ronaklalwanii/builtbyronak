@@ -70,7 +70,7 @@ export const SERVICES = [
     short: "New stores built end to end: setup, design, product pages, apps and launch.",
     flagship: true,
     description:
-      "A complete Shopify store, built end to end. Store setup, theme design, product and collection pages, navigation, apps, payments and shipping, then launch. I've delivered 15 stores for UK brands through my studio, The Hive Digital, from brand identity through to the live site.",
+      "A complete Shopify store, built end to end. Store setup, theme design, product and collection pages, navigation, apps, payments and shipping, then launch. I've delivered 15 stores for UK brands from brand identity through to the live site.",
     price: "From $1,800",
     turnaround: "3-5 weeks · scoped upfront",
   },
@@ -111,7 +111,7 @@ export const WORK = [
     title: "Freelance React & Shopify Developer",
     body: "Working directly with startups and brands on React and Next.js web apps, and on Shopify stores.",
     bullets: [
-      "Delivered 15 Shopify stores and sites through my studio, The Hive Digital, from brand identity to live store",
+      "Delivered 15 Shopify stores and sites, from brand identity to live store",
       "Custom Liquid sections, landing pages and store speed work",
       "React, Next.js, TypeScript and AI integration work for startups and product teams",
     ],
@@ -393,7 +393,7 @@ export const SHOPIFY_STORES = [
   {
     name: "Cozy Skies",
     blurb: "Outdoor sleep brand launched from scratch: product, brand and Shopify store.",
-    summary: "A done-for-you launch for Cozy Skies, a UK outdoor brand built around one hero product, the Solace sleeping bag. Delivered through my studio, The Hive Digital: product sourcing, brand identity, and the Shopify store design and build. The homepage sells one product the way campers weigh it up: a sunset-campsite hero, spec-led benefits, a comparison table against ordinary sleeping bags, use cases from wild camping to motorhomes, reviews, a Trail Stories blog and newsletter sign-up.",
+    summary: "A done-for-you launch for Cozy Skies, a UK outdoor brand built around one hero product, the Solace sleeping bag. Delivered end to end: product sourcing, brand identity, and the Shopify store design and build. The homepage sells one product the way campers weigh it up: a sunset-campsite hero, spec-led benefits, a comparison table against ordinary sleeping bags, use cases from wild camping to motorhomes, reviews, a Trail Stories blog and newsletter sign-up.",
     tags: [
       "Product sourcing",
       "Brand identity",
@@ -414,7 +414,7 @@ export const SHOPIFY_STORES = [
   {
     name: "Snatched",
     blurb: "At-home beauty-tech brand: device range, salon-inspired identity and store.",
-    summary: "A done-for-you launch for Snatched, a UK beauty brand selling LED, EMS and facial devices for use at home. Delivered through my studio, The Hive Digital: product sourcing, brand identity, and the Shopify store design and build. The store leads with benefits and trust: a 'Lift, Sculpt, Glow' hero, a trust bar, a product grid with pricing and reviews, research-backed stats on facial EMS, explainers on LED, EMS and radio-frequency technology, a Journal of at-home routines and newsletter sign-up.",
+    summary: "A done-for-you launch for Snatched, a UK beauty brand selling LED, EMS and facial devices for use at home. Delivered end to end: product sourcing, brand identity, and the Shopify store design and build. The store leads with benefits and trust: a 'Lift, Sculpt, Glow' hero, a trust bar, a product grid with pricing and reviews, research-backed stats on facial EMS, explainers on LED, EMS and radio-frequency technology, a Journal of at-home routines and newsletter sign-up.",
     tags: [
       "Product sourcing",
       "Brand identity",
@@ -435,7 +435,7 @@ export const SHOPIFY_STORES = [
   {
     name: "Soluna Wellness",
     blurb: "Premium sauna and cold-plunge brand, designed for high-ticket buying.",
-    summary: "A done-for-you launch for Soluna Wellness, a UK brand selling saunas, ice baths and accessories. Delivered through my studio, The Hive Digital: product sourcing, brand identity, and the Shopify store design and build. Because these are considered purchases, the store does the explaining: a full-width hero carousel, spotlights on the Halo outdoor sauna and the cold-plunge ritual, tabbed benefits for performance, health and longevity, collection carousels, customer results, a maintenance FAQ, buying guides in the Journal and newsletter sign-up.",
+    summary: "A done-for-you launch for Soluna Wellness, a UK brand selling saunas, ice baths and accessories. Delivered end to end: product sourcing, brand identity, and the Shopify store design and build. Because these are considered purchases, the store does the explaining: a full-width hero carousel, spotlights on the Halo outdoor sauna and the cold-plunge ritual, tabbed benefits for performance, health and longevity, collection carousels, customer results, a maintenance FAQ, buying guides in the Journal and newsletter sign-up.",
     tags: [
       "Product sourcing",
       "Brand identity",
@@ -458,7 +458,7 @@ export const SHOPIFY_STORES = [
   {
     name: "Kovari",
     blurb: "Science-led haircare brand: range, identity and storefront.",
-    summary: "A done-for-you launch for Kovari, a London haircare brand with cleanse, nourish and styling ranges. Delivered through my studio, The Hive Digital: product sourcing, brand identity, and the Shopify store design and build. Glassy best-seller cards sit on an editorial hero, followed by product spotlights, a 'haircare by the numbers' stats band, eco-packaging and ingredients messaging, a Shop Haircare range with prices, the Styling Atelier, the Kovari Edit journal and an Insider Updates sign-up.",
+    summary: "A done-for-you launch for Kovari, a London haircare brand with cleanse, nourish and styling ranges. Delivered end to end: product sourcing, brand identity, and the Shopify store design and build. Glassy best-seller cards sit on an editorial hero, followed by product spotlights, a 'haircare by the numbers' stats band, eco-packaging and ingredients messaging, a Shop Haircare range with prices, the Styling Atelier, the Kovari Edit journal and an Insider Updates sign-up.",
     tags: [
       "Product sourcing",
       "Brand identity",
@@ -480,7 +480,7 @@ export const SHOPIFY_STORES = [
   {
     name: "Dear Glow",
     blurb: "Everyday beauty tools brand: brushes, sponges and organisers.",
-    summary: "A done-for-you launch for Dear Glow, a skin and beauty brand selling makeup brushes, blending sponges and beauty storage. Delivered through my studio, The Hive Digital: product sourcing, brand identity, and the Shopify store design and build. Product-led sections carry the store: a best-seller card for the 14-piece brush set, an 'Organised' feature for beauty storage, the Dear Glow difference, the Dear Glow Edit categories and journal, reviews and a 'Stay in the Glow' sign-up.",
+    summary: "A done-for-you launch for Dear Glow, a skin and beauty brand selling makeup brushes, blending sponges and beauty storage. Delivered end to end: product sourcing, brand identity, and the Shopify store design and build. Product-led sections carry the store: a best-seller card for the 14-piece brush set, an 'Organised' feature for beauty storage, the Dear Glow difference, the Dear Glow Edit categories and journal, reviews and a 'Stay in the Glow' sign-up.",
     tags: [
       "Product sourcing",
       "Brand identity",
@@ -500,7 +500,7 @@ export const SHOPIFY_STORES = [
   {
     name: "Elqorin",
     blurb: "Home sauna and cold-plunge brand with contrast-therapy bundles.",
-    summary: "A done-for-you launch for Elqorin, a UK recovery brand selling home saunas, cold plunges and heat-plus-cold contrast bundles. Delivered through my studio, The Hive Digital: product sourcing, brand identity, and the Shopify store design and build. It tells a problem-to-solution story, then presents three priced paths (Saunas, Cold Plunges and Heat + Cold), the delivery, warranty and returns standard, accessories, an FAQ on electrics, space and installation, and a direct line to an expert.",
+    summary: "A done-for-you launch for Elqorin, a UK recovery brand selling home saunas, cold plunges and heat-plus-cold contrast bundles. Delivered end to end: product sourcing, brand identity, and the Shopify store design and build. It tells a problem-to-solution story, then presents three priced paths (Saunas, Cold Plunges and Heat + Cold), the delivery, warranty and returns standard, accessories, an FAQ on electrics, space and installation, and a direct line to an expert.",
     tags: [
       "Product sourcing",
       "Brand identity",
@@ -521,7 +521,7 @@ export const SHOPIFY_STORES = [
   {
     name: "Consent in Practice",
     blurb: "Brand and Shopify site for a UK consent and safeguarding training consultancy.",
-    summary: "Consent in Practice is a UK consultancy that trains organisations on consent, safeguarding and digital harm. Delivered through my studio, The Hive Digital: brand identity and the Shopify site design and build. The site walks buyers from the problem to the business case and return on prevention, through five programmes from a 90-minute workshop to an annual partnership, the research-led methodology, case studies and founder Holly Kent's story, with consultation calls to action throughout.",
+    summary: "Consent in Practice is a UK consultancy that trains organisations on consent, safeguarding and digital harm. Delivered end to end: brand identity and the Shopify site design and build. The site walks buyers from the problem to the business case and return on prevention, through five programmes from a 90-minute workshop to an annual partnership, the research-led methodology, case studies and founder Holly Kent's story, with consultation calls to action throughout.",
     tags: [
       "Brand identity",
       "UI design",
@@ -548,7 +548,7 @@ export const SHOPIFY_STORES = [
   {
     name: "PJ Soul",
     blurb: "Matching family pyjama brand, launched for Christmas.",
-    summary: "A done-for-you launch for PJ Soul, a family sleepwear brand selling matching Christmas pyjama sets. Delivered through my studio, The Hive Digital: product sourcing, brand identity, and the Shopify store design and build. The store is built around the gifting season: a 'Christmas Starts Here' hero, a collection grid with Luxe, Sale and Premium badges, Christmas cards for one-at-a-time gifting, signature pyjama features, reviews, gift guides in the journal, a sale countdown and the Cosy Club loyalty programme.",
+    summary: "A done-for-you launch for PJ Soul, a family sleepwear brand selling matching Christmas pyjama sets. Delivered end to end: product sourcing, brand identity, and the Shopify store design and build. The store is built around the gifting season: a 'Christmas Starts Here' hero, a collection grid with Luxe, Sale and Premium badges, Christmas cards for one-at-a-time gifting, signature pyjama features, reviews, gift guides in the journal, a sale countdown and the Cosy Club loyalty programme.",
     tags: [
       "Product sourcing",
       "Brand identity",
@@ -571,7 +571,7 @@ export const SHOPIFY_STORES = [
   {
     name: "Milo & Mae",
     blurb: "Parenting brand built around one smart product, the SmartTemp thermos.",
-    summary: "A done-for-you launch for Milo & Mae, a parenting brand built around the SmartTemp thermos, which shows the water temperature on its lid for feeds on the go. Delivered through my studio, The Hive Digital: product sourcing, brand identity, and the Shopify store design and build. The pages follow a parent's day: an oversized SMART TEMP hero, 'Ready when you are' use cases for days out, parent reviews, Helpful Reads feeding guides, support cards for FAQs and contact, and a newsletter offer.",
+    summary: "A done-for-you launch for Milo & Mae, a parenting brand built around the SmartTemp thermos, which shows the water temperature on its lid for feeds on the go. Delivered end to end: product sourcing, brand identity, and the Shopify store design and build. The pages follow a parent's day: an oversized SMART TEMP hero, 'Ready when you are' use cases for days out, parent reviews, Helpful Reads feeding guides, support cards for FAQs and contact, and a newsletter offer.",
     tags: [
       "Product sourcing",
       "Brand identity",
@@ -592,7 +592,7 @@ export const SHOPIFY_STORES = [
   {
     name: "Fig & Mouse",
     blurb: "Design-led dog walking accessories: product, brand and store.",
-    summary: "A done-for-you launch for Fig & Mouse, a pet brand selling printed harnesses, leashes, poop-bag holders and bundled walk sets. Delivered through my studio, The Hive Digital: product sourcing, brand identity, and the Shopify store design and build. A 'Walk with purpose' hero leads into shop-the-essentials collections, the comfort research behind the harness design, brand values, pet-parent reviews, a Giving Back section supporting the Pug Nation LA rescue, a journal and newsletter sign-up.",
+    summary: "A done-for-you launch for Fig & Mouse, a pet brand selling printed harnesses, leashes, poop-bag holders and bundled walk sets. Delivered end to end: product sourcing, brand identity, and the Shopify store design and build. A 'Walk with purpose' hero leads into shop-the-essentials collections, the comfort research behind the harness design, brand values, pet-parent reviews, a Giving Back section supporting the Pug Nation LA rescue, a journal and newsletter sign-up.",
     tags: [
       "Product sourcing",
       "Brand identity",
@@ -613,7 +613,7 @@ export const SHOPIFY_STORES = [
   {
     name: "Albies",
     blurb: "Dog walking and visibility gear brand: products, brand and store.",
-    summary: "A done-for-you launch for Albies Pet Supplies, a dog gear brand selling LED harnesses, collars and leads. Delivered through my studio, The Hive Digital: product sourcing, brand identity, and the Shopify store design and build. The range is organised around three needs, Control, Freedom and Safety, supported by research-led trust stats, an Everyday Essentials carousel, reviews, the brand and shelter-support story, a Dog Walking Edit journal and delivery and support perks with newsletter sign-up.",
+    summary: "A done-for-you launch for Albies Pet Supplies, a dog gear brand selling LED harnesses, collars and leads. Delivered end to end: product sourcing, brand identity, and the Shopify store design and build. The range is organised around three needs, Control, Freedom and Safety, supported by research-led trust stats, an Everyday Essentials carousel, reviews, the brand and shelter-support story, a Dog Walking Edit journal and delivery and support perks with newsletter sign-up.",
     tags: [
       "Product sourcing",
       "Brand identity",
@@ -635,7 +635,7 @@ export const SHOPIFY_STORES = [
   {
     name: "Scented Drive",
     blurb: "Car fragrance brand built around an automatic vent diffuser.",
-    summary: "A done-for-you launch for ScentedDrive, a UK car fragrance brand selling an automatic vent diffuser with refillable scents. Delivered through my studio, The Hive Digital: product sourcing, brand identity, and the Shopify store design and build. A 'Freshness that drives with you' hero leads into product features, six scents from Lavender to White Tea, a three-step installation guide, refills, an FAQ on charging and usage, customer photo reviews, a journal and newsletter sign-up.",
+    summary: "A done-for-you launch for ScentedDrive, a UK car fragrance brand selling an automatic vent diffuser with refillable scents. Delivered end to end: product sourcing, brand identity, and the Shopify store design and build. A 'Freshness that drives with you' hero leads into product features, six scents from Lavender to White Tea, a three-step installation guide, refills, an FAQ on charging and usage, customer photo reviews, a journal and newsletter sign-up.",
     tags: [
       "Product sourcing",
       "Brand identity",
@@ -658,7 +658,7 @@ export const SHOPIFY_STORES = [
   {
     name: "Oryn Wellness",
     blurb: "Sauna and recovery brand, designed around the home ritual.",
-    summary: "A done-for-you launch for Oryn Wellness, a UK brand selling saunas, ice baths and recovery accessories. Delivered through my studio, The Hive Digital: product sourcing, brand identity, and the Shopify store design and build. A 'Reset, at your own pace' hero carousel opens onto ice bath, sauna and accessory categories, session guidance on temperature, duration and sizing, a setup-and-care FAQ, a 'Designed Around Your Ritual' carousel featuring the Arca sauna and Fjord cold plunge, the Oryn Journal and a founder note.",
+    summary: "A done-for-you launch for Oryn Wellness, a UK brand selling saunas, ice baths and recovery accessories. Delivered end to end: product sourcing, brand identity, and the Shopify store design and build. A 'Reset, at your own pace' hero carousel opens onto ice bath, sauna and accessory categories, session guidance on temperature, duration and sizing, a setup-and-care FAQ, a 'Designed Around Your Ritual' carousel featuring the Arca sauna and Fjord cold plunge, the Oryn Journal and a founder note.",
     tags: [
       "Product sourcing",
       "Brand identity",
@@ -678,7 +678,7 @@ export const SHOPIFY_STORES = [
   {
     name: "Elevate Her",
     blurb: "Women's supplement brand: range, identity and store.",
-    summary: "A done-for-you launch for Elevate Her Supplements, a women's health brand selling vitamins, collagen, gut-health and menopause support. Delivered through my studio, The Hive Digital: product sourcing, brand identity, and the Shopify store design and build. Ingredient education leads (B12, magnesium, D3, omega, probiotics and collagen), followed by customer favourites such as GI-Balance+ and MenoEase, the 'Shine From Within' mission, collections, a founder story rooted in one woman's postnatal journey, a journal and newsletter sign-up.",
+    summary: "A done-for-you launch for Elevate Her Supplements, a women's health brand selling vitamins, collagen, gut-health and menopause support. Delivered end to end: product sourcing, brand identity, and the Shopify store design and build. Ingredient education leads (B12, magnesium, D3, omega, probiotics and collagen), followed by customer favourites such as GI-Balance+ and MenoEase, the 'Shine From Within' mission, collections, a founder story rooted in one woman's postnatal journey, a journal and newsletter sign-up.",
     tags: [
       "Product sourcing",
       "Brand identity",
@@ -699,7 +699,7 @@ export const SHOPIFY_STORES = [
   {
     name: "Avor Wellness",
     blurb: "Home sauna and portable ice bath brand for UK buyers.",
-    summary: "A done-for-you launch for Avor Wellness, a UK home recovery brand selling infrared saunas and portable ice baths. Delivered through my studio, The Hive Digital: product sourcing, brand identity, and the Shopify store design and build. A 'Your Space to Unwind' hero with a returns, delivery and quality trust bar leads into infrared research stats, priced products (the Flow ice bath and the Halo and Haven saunas), sauna benefits, reviews, an FAQ on heating, maintenance and running costs, a journal and a Talk to an Expert route.",
+    summary: "A done-for-you launch for Avor Wellness, a UK home recovery brand selling infrared saunas and portable ice baths. Delivered end to end: product sourcing, brand identity, and the Shopify store design and build. A 'Your Space to Unwind' hero with a returns, delivery and quality trust bar leads into infrared research stats, priced products (the Flow ice bath and the Halo and Haven saunas), sauna benefits, reviews, an FAQ on heating, maintenance and running costs, a journal and a Talk to an Expert route.",
     tags: [
       "Product sourcing",
       "Brand identity",
@@ -720,21 +720,21 @@ export const SHOPIFY_STORES = [
 ];
 
 // -- STUDIO BUILDS (SIDE C) ------------------------------------
-//  Websites, products and mobile apps designed and built at The Hive
-//  Digital. Most are concept builds with no client, and say so.
+//  Websites, products and mobile apps I designed and built.
+//  Most are concept builds with no client, and say so.
 //  Screenshots are 1280px WebP (plus an -800 sibling) in
 //  public/images/projects/<slug>/. images: [file, caption]; the
 //  first one is the cover.
-const CONCEPT_ROLE = "The Hive Digital. Concept build, no client";
+const CONCEPT_ROLE = "Concept build, no client";
 export const STUDIO_BUILDS = [
   {
     slug: "paddock",
     name: "Paddock",
     sector: "Car consultancy concept",
     blurb: "Scroll-driven 4K video website for a premium car buying consultancy.",
-    summary: "Paddock is a concept website for a car buying consultancy: the kind of firm that sources, inspects and imports cars for buyers who would rather not gamble. Designed and built at my studio, The Hive Digital. The hero plays 4K footage inside a steering wheel that opens into a full-screen reel as you scroll. Below it sit count-up stats, a full-screen numbered services slider, a sticky services section where the footage changes as you read, and a full-screen statement section. Graphite palette with a cognac accent, hand-coded as a single page with GSAP ScrollTrigger and Lenis smooth scrolling.",
+    summary: "Paddock is a concept website for a car buying consultancy: the kind of firm that sources, inspects and imports cars for buyers who would rather not gamble. Designed and built as a concept, with no client. The hero plays 4K footage inside a steering wheel that opens into a full-screen reel as you scroll. Below it sit count-up stats, a full-screen numbered services slider, a sticky services section where the footage changes as you read, and a full-screen statement section. Graphite palette with a cognac accent, hand-coded as a single page with GSAP ScrollTrigger and Lenis smooth scrolling.",
     problem: "A consultancy advising on five- and six-figure cars has to look as considered as the cars. A template site with stock photos and a contact form reads like a dealer, not an advisor.",
-    outcome: "Live at paddock.thehive-digital.com as a reference for automotive, luxury and other video-led brand sites.",
+    outcome: "Live as a reference for automotive, luxury and other video-led brand sites.",
     role: CONCEPT_ROLE,
     live: "https://paddock.thehive-digital.com",
     tags: ["HTML, CSS & JS", "GSAP ScrollTrigger", "Lenis", "4K video"],
@@ -763,9 +763,9 @@ export const STUDIO_BUILDS = [
     name: "Signalroom",
     sector: "AI feedback SaaS concept",
     blurb: "Marketing site for an AI customer feedback product, built as a concept SaaS launch.",
-    summary: "Signalroom is a made-up AI product for customer feedback, and this is its launch site: a concept from my studio, The Hive Digital, to show what a funded SaaS brand site can look like. Reviews, support tickets, social posts and app store comments flow into a live hero feed, an interactive signal graph links seven channels to one checkout issue, and a dashboard preview shows issues ranked by impact. Built as a React app with Tailwind, shadcn/ui and Motion, with every line of copy in one content file so the brand can be changed fast.",
+    summary: "Signalroom is a made-up AI product for customer feedback, and this is its launch site: a concept I built to show what a funded SaaS brand site can look like. Reviews, support tickets, social posts and app store comments flow into a live hero feed, an interactive signal graph links seven channels to one checkout issue, and a dashboard preview shows issues ranked by impact. Built as a React app with Tailwind, shadcn/ui and Motion, with every line of copy in one content file so the brand can be changed fast.",
     problem: "An early product rarely has a dashboard worth demoing or customers worth quoting. The site has to explain the product, show it working and earn a demo request before anyone signs in.",
-    outcome: "Live at signalroom.thehive-digital.com as a reference for SaaS, AI and B2B product launch sites.",
+    outcome: "Live as a reference for SaaS, AI and B2B product launch sites.",
     role: CONCEPT_ROLE,
     live: "https://signalroom.thehive-digital.com",
     tags: ["React 19 & TypeScript", "Tailwind CSS v4", "shadcn/ui", "Motion"],
@@ -792,9 +792,9 @@ export const STUDIO_BUILDS = [
     name: "Solcomb Solar",
     sector: "Home solar concept",
     blurb: "Website and savings tools for a home solar installer, built as a concept brand.",
-    summary: "Solcomb Solar is a made-up US home solar and battery installer, and this is its full website: a concept from my studio, The Hive Digital, to show what a lead-generating site for a home services company can look like. Visitors get a 60-second savings calculator, a roof designer, a loan calculator that compares the payment with their bill, nine sample projects on a filterable hex map of the US, and a five-step booking form. Every number on the site comes from one tested calculation library, so the savings, payments and project figures always agree. Built as a React app with Tailwind, shadcn/ui and Motion.",
+    summary: "Solcomb Solar is a made-up US home solar and battery installer, and this is its full website: a concept I built to show what a lead-generating site for a home services company can look like. Visitors get a 60-second savings calculator, a roof designer, a loan calculator that compares the payment with their bill, nine sample projects on a filterable hex map of the US, and a five-step booking form. Every number on the site comes from one tested calculation library, so the savings, payments and project figures always agree. Built as a React app with Tailwind, shadcn/ui and Motion.",
     problem: "Solar is a big, unfamiliar purchase. Most installer sites hide the price behind a form, so visitors leave to compare elsewhere. The site has to show savings, payments and real-looking installs up front, and still turn that interest into a booked roof check.",
-    outcome: "Live at solcomb.thehive-digital.com as a reference for solar, home services and trades websites.",
+    outcome: "Live as a reference for solar, home services and trades websites.",
     role: CONCEPT_ROLE,
     live: "https://solcomb.thehive-digital.com",
     tags: ["React 19 & TypeScript", "Tailwind CSS v4", "shadcn/ui", "Motion", "Recharts"],
@@ -821,9 +821,9 @@ export const STUDIO_BUILDS = [
     name: "Intake",
     sector: "Clinic check-in concept",
     blurb: "Patient check-in and a live triaged queue for clinics, built as a concept product.",
-    summary: "Intake is a concept product from my studio, The Hive Digital, to show what a modern clinic check-in can look like. Patients fill a five-step form on their phone covering their details, visit reason, symptoms and pain, allergies and medications, and insurance. Every check-in is triaged Urgent, Soon or Routine with the reasons shown, and lands in a live queue at the front desk with a full patient panel. Clinic staff also get a patient directory, a form builder with a printable QR check-in link, 14-day analytics and editable triage rules. Patients can only submit; only signed-in clinic staff can read the queue. Built with Next.js, TypeScript, Tailwind, shadcn/ui and Supabase, with fake patient data only.",
+    summary: "Intake is a concept product I built to show what a modern clinic check-in can look like. Patients fill a five-step form on their phone covering their details, visit reason, symptoms and pain, allergies and medications, and insurance. Every check-in is triaged Urgent, Soon or Routine with the reasons shown, and lands in a live queue at the front desk with a full patient panel. Clinic staff also get a patient directory, a form builder with a printable QR check-in link, 14-day analytics and editable triage rules. Patients can only submit; only signed-in clinic staff can read the queue. Built with Next.js, TypeScript, Tailwind, shadcn/ui and Supabase, with fake patient data only.",
     problem: "In most clinics patients fill a clipboard, wait, and get called in arrival order. Staff only learn who is unwell, allergic or uninsured when the paper reaches them. A check-in has to be quick on a phone, and the desk needs the important details sorted before the patient sits down.",
-    outcome: "Live at intake.thehive-digital.com as a reference for clinic, healthcare and booking products.",
+    outcome: "Live as a reference for clinic, healthcare and booking products.",
     role: CONCEPT_ROLE,
     live: "https://intake.thehive-digital.com",
     tags: ["Next.js & TypeScript", "Tailwind CSS v4", "shadcn/ui", "Supabase Realtime", "Row-level security"],
@@ -849,9 +849,9 @@ export const STUDIO_BUILDS = [
     name: "Corvane Coachworks",
     sector: "Coachbuilder concept",
     blurb: "Scroll-driven brand site for a made-up coachbuilding studio.",
-    summary: "Corvane Coachworks is a made-up studio that builds one-off cars, and this is its brand site: a concept from my studio, The Hive Digital, to show what a premium automotive site can feel like. A scroll-scrubbed hero, a three-step process carousel, a statement that reveals word by word, a sticky services section where the photography changes with each discipline, and a full-screen closing statement. New name, logo and copy, dark studio car photography throughout, in a graphite palette with a copper accent.",
+    summary: "Corvane Coachworks is a made-up studio that builds one-off cars, and this is its brand site: a concept I built to show what a premium automotive site can feel like. A scroll-scrubbed hero, a three-step process carousel, a statement that reveals word by word, a sticky services section where the photography changes with each discipline, and a full-screen closing statement. New name, logo and copy, dark studio car photography throughout, in a graphite palette with a copper accent.",
     problem: "People commissioning a one-off car rarely fill in a form on a whim. The site has to feel as considered as the cars, explain the process and make a first conversation feel safe.",
-    outcome: "Live at corvane.thehive-digital.com as a reference for automotive, luxury and other motion-led brand sites.",
+    outcome: "Live as a reference for automotive, luxury and other motion-led brand sites.",
     role: CONCEPT_ROLE,
     live: "https://corvane.thehive-digital.com",
     tags: ["Next.js", "Scroll-scrubbed video", "GSAP", "Car photography"],
@@ -879,9 +879,9 @@ export const STUDIO_BUILDS = [
     name: "Aulden Studio",
     sector: "Interior studio concept",
     blurb: "Calm, image-led site for a made-up interior design and architecture studio.",
-    summary: "Aulden Studio is a made-up London practice for interiors, architecture and renovation, and this is its 13-page site: a concept from my studio, The Hive Digital, to show what a premium studio site can feel like. A full-bleed hero, a word-by-word studio statement, a four-step process, a projects index with seven case-study pages, the team, FAQs and a contact page. New name, logo, copy and photography throughout, in warm stone and oak tones.",
+    summary: "Aulden Studio is a made-up London practice for interiors, architecture and renovation, and this is its 13-page site: a concept I built to show what a premium studio site can feel like. A full-bleed hero, a word-by-word studio statement, a four-step process, a projects index with seven case-study pages, the team, FAQs and a contact page. New name, logo, copy and photography throughout, in warm stone and oak tones.",
     problem: "People hiring an interior designer judge the studio by its pictures and its tone long before they get in touch. The site has to feel as calm and considered as the rooms, show real depth of work and make a first conversation easy.",
-    outcome: "Live at aulden.thehive-digital.com as a reference for interior designers, architects and other design-led studios.",
+    outcome: "Live as a reference for interior designers, architects and other design-led studios.",
     role: CONCEPT_ROLE,
     live: "https://aulden.thehive-digital.com",
     tags: ["Framer", "13 pages", "Scroll animation", "Custom photography"],
@@ -909,11 +909,12 @@ export const STUDIO_BUILDS = [
     name: "Soluna Wellness app",
     sector: "Shopify shopping app",
     blurb: "iOS and Android shopping app for a premium sauna and ice bath brand.",
-    summary: "A shopping app for Soluna Wellness, the UK sauna and ice bath brand whose Shopify store is on Side B. Built at my studio, The Hive Digital. The app reads the catalogue straight from Shopify through the Storefront API, so products, prices, collections and Journal articles stay in step with the store, with no separate backend to run. Customers browse by category, filter and sort, search, open full product pages with a photo gallery, colourways and quantity, add to a bag, and read buying guides. Built with React Native and Expo for iOS and Android from one codebase. Product photos show as placeholders until the store's photography is uploaded.",
+    summary: "A shopping app for Soluna Wellness, the UK sauna and ice bath brand, whose Shopify store is on Side B. The app reads the catalogue straight from Shopify through the Storefront API, so products, prices, collections and Journal articles stay in step with the store, with no separate backend to run. Customers browse by category, filter and sort, search, open full product pages with a photo gallery, colourways and quantity, add to a bag, and read buying guides. Built with React Native and Expo for iOS and Android from one codebase. Product photos show as placeholders until the store's photography is uploaded.",
     problem: "A sauna is a considered purchase. Buyers compare models, read guides and return several times. An app keeps the brand on their phone between visits, but it must never drift from the store's prices and stock.",
     outcome: "Pre-launch. Built against the brand's Shopify catalogue; Shopify checkout in the app and app-store release are the next steps.",
-    role: "Design and build, The Hive Digital",
+    role: "Design and build",
     live: "",
+    demo: { src: "/videos/soluna-app-demo.mp4", poster: "/videos/soluna-app-demo-poster.jpg", width: 576, height: 1248, duration: "1:05" },
     tags: ["React Native & Expo", "iOS & Android", "Shopify Storefront API", "TypeScript"],
     tracks: [
       "Home, shop, collection and search screens",
@@ -933,7 +934,7 @@ export const STUDIO_BUILDS = [
     name: "Karak Lane",
     sector: "Café ordering app concept",
     blurb: "Order-ahead app for a karak tea café chain, built as a concept product.",
-    summary: "Karak Lane is a made-up Dubai karak café chain, and this is its ordering app: a concept from my studio, The Hive Digital, to show what a café or quick-service brand can put in its customers' hands. Customers pick a branch, browse the menu, choose size, sugar and add-ons, and pay through a demo sheet with Apple Pay, card or pay at the counter. Orders can be walk-in or car pickup with a time slot, and a live tracker moves from received to collected, with a lock-screen preview. A stamp card, tier progress and offers bring people back, and a kitchen board lets staff move orders along by branch. Built with React Native and Expo for iOS and Android, with demo data and payments only.",
+    summary: "Karak Lane is a made-up Dubai karak café chain, and this is its ordering app: a concept I built to show what a café or quick-service brand can put in its customers' hands. Customers pick a branch, browse the menu, choose size, sugar and add-ons, and pay through a demo sheet with Apple Pay, card or pay at the counter. Orders can be walk-in or car pickup with a time slot, and a live tracker moves from received to collected, with a lock-screen preview. A stamp card, tier progress and offers bring people back, and a kitchen board lets staff move orders along by branch. Built with React Native and Expo for iOS and Android, with demo data and payments only.",
     problem: "Karak cafés are busiest in short morning and evening rushes. Customers who see a queue drive on. An ordering app has to be faster than the queue, remember their usual, and give them a reason to come back.",
     outcome: "A working reference for café, restaurant and quick-service ordering apps.",
     role: CONCEPT_ROLE,
@@ -951,6 +952,58 @@ export const STUDIO_BUILDS = [
       ["/images/projects/karak-lane/karak-lane-ordering.webp", "Home, item options and bag"],
       ["/images/projects/karak-lane/karak-lane-checkout.webp", "Payment, order tracker and rewards"],
       ["/images/projects/karak-lane/karak-lane-branches.webp", "Branches, menu and past orders"],
+    ],
+  },
+  {
+    slug: "11labs-app",
+    name: "11Labs app",
+    sector: "Light therapy shopping app",
+    blurb: "iOS and Android app for a UK light therapy and skincare brand, tuned by wavelength.",
+    summary: "A shopping and ritual app for 11Labs, the UK red light therapy and skincare brand. One value, the light's wavelength from 633 to 940nm, lights the whole app: customers pick what they want to support, the dial tunes to it, and the products that run that wavelength come forward. Past 780nm the light is invisible, so the screen goes dark and the phone gives a pulse instead. The app carries the brand's real catalogue, prices and photos from its Shopify store, a guided four-step ritual timer that survives a locked phone, a science section, saved items, orders and a bag. Built with React Native and Expo for iOS and Android.",
+    problem: "Light therapy products are sold by wavelength, and most shoppers do not know what 633nm or 850nm does for them. A product grid does not explain it. The app had to start from the outcome a customer wants and turn the science into something they can see and feel.",
+    outcome: "Pre-launch. Built on the brand's real catalogue of 26 products; Shopify checkout, customer accounts and app-store release are the next steps.",
+    role: "Design and build",
+    live: "",
+    demo: { src: "/videos/11labs-app-demo.mp4", poster: "/videos/11labs-app-demo-poster.jpg", width: 720, height: 1560, duration: "2:01" },
+    tags: ["React Native & Expo", "iOS & Android", "Skia", "Reanimated", "Shopify", "TypeScript"],
+    tracks: [
+      "Wavelength dial from 633 to 940nm that drives every screen",
+      "Outcome picker that re-sorts the matching products",
+      "Shop with sort, filters and search",
+      "Product pages with gallery, variants and a sticky buy bar",
+      "Four-step ritual timer with haptics, reminders and streaks",
+      "Catalogue, prices and photos synced from Shopify",
+    ],
+    images: [
+      ["/images/projects/11labs-app/11labs-app-home.webp", "Home, outcome picker and matched products"],
+      ["/images/projects/11labs-app/11labs-app-tune.webp", "Wavelength dial, shop and product page"],
+      ["/images/projects/11labs-app/11labs-app-ritual.webp", "Ritual timer, science and account"],
+    ],
+  },
+  {
+    slug: "brixx-app",
+    name: "Brixx Marketing app",
+    sector: "Agency client portal app",
+    blurb: "One app for a UK ads agency: prospects, a client portal and the team's admin console.",
+    summary: "An app for Brixx Marketing, the UK social ads and lead generation agency for local businesses. One install has three doors. Discover shows a prospect the free 30-day offer, published results and FAQs, and books an assessment call. The client portal shows each business its enquiries, customers won, ad spend, campaigns, leads, reports, advert approvals and messages with its account manager. The admin console gives the agency team the whole portfolio, clients, sales pipeline, inbox, and creative and report publishing. Client and admin share the same data, so when the team publishes a report or an advert for approval, the client sees it. Built with React Native and Expo for iOS and Android.",
+    problem: "Ad reports are usually full of impressions and click rates that mean little to a plumber or a barber. The app had to put the numbers in the order that matters to the business owner: customers, then enquiries, then cost, with clicks last.",
+    outcome: "Pre-launch. A working app on demo data across 38 screens; the Meta ads data, SMS, payments and app-store release are the next steps.",
+    role: "Design and build",
+    live: "",
+    demo: { src: "/videos/brixx-app-demo.mp4", poster: "/videos/brixx-app-demo-poster.jpg", width: 288, height: 640, duration: "4:53" },
+    tags: ["React Native & Expo", "iOS & Android", "Skia charts", "Zustand", "TypeScript"],
+    tracks: [
+      "Discover: offer, results, FAQs and call booking",
+      "Client portal: enquiries heatmap, leads and ad spend",
+      "Campaign reports and advert approvals",
+      "Admin console: portfolio, clients and sales pipeline",
+      "Creative and report publishing, inbox and team",
+      "Charts drawn with Skia, with unit-tested geometry",
+    ],
+    images: [
+      ["/images/projects/brixx-app/brixx-app-client.webp", "Client dashboard, leads and campaign report"],
+      ["/images/projects/brixx-app/brixx-app-discover.webp", "Free 30-day offer, results and call booking"],
+      ["/images/projects/brixx-app/brixx-app-admin.webp", "Admin overview, sales pipeline and client detail"],
     ],
   },
 ];

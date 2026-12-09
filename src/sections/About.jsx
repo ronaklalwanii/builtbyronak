@@ -41,7 +41,7 @@ export default function About() {
           Before going independent I spent seven years inside product teams: React admin templates used in 2,000+
           deployments, HIPAA-compliant portals for 5,000+ medical practices, a multi-tenant platform for 500+ retailers,
           and an AI litigation platform that cut case review time from roughly 40 hours to 6. Today I build web apps and
-          AI features for startups, and Shopify stores through my studio, The Hive Digital.
+          AI features for startups, and Shopify stores end to end.
         </p>
         <p data-lines>
           Outside work: jazz and blues, MMA training, and a lot of travel. I work async by default: written briefs, clear

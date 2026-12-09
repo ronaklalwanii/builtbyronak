@@ -470,6 +470,8 @@ a:hover > .sleeve, a:focus-visible > .sleeve, .album__cover:hover .sleeve, .albu
   .liner { grid-template-columns: 1fr 1fr; column-gap: var(--gut); }
 }
 
+.case__demo { padding-inline: var(--pad); margin-bottom: clamp(32px, 5vw, 80px); display: grid; justify-items: center; gap: 16px; scroll-margin-top: 96px; }
+.case__demo video { width: min(360px, 100%); height: auto; max-height: 80vh; object-fit: contain; border-radius: 28px; background: #000; }
 .case__shots { display: grid; grid-template-columns: repeat(12, 1fr); column-gap: var(--gut); row-gap: clamp(32px, 5vw, 80px); padding-inline: var(--pad); }
 .shot { grid-column: 1 / -1; margin: 0; }
 .shot img { width: 100%; height: auto; background: var(--ink); }

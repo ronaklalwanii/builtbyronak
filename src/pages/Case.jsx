@@ -148,6 +148,17 @@ export default function Case({ slug }) {
                   </dd>
                 </>
               )}
+              {c.demo && (
+                <>
+                  <dt>Demo</dt>
+                  <dd className="credits__links">
+                    <A href={`${c.href}#demo`}>Watch the demo ({c.demo.duration})</A>
+                    <a href={c.demo.src} target="_blank" rel="noopener noreferrer">
+                      Open video <span aria-hidden="true">↗</span>
+                    </a>
+                  </dd>
+                </>
+              )}
               {c.links?.length > 0 && (
                 <>
                   <dt>Live demos</dt>
@@ -164,6 +175,22 @@ export default function Case({ slug }) {
           </section>
         </div>
       </div>
+
+      {c.demo && (
+        <section className="case__demo" id="demo" aria-label={`${c.name} demo video`}>
+          <h2 className="label">Watch the demo · {c.demo.duration}</h2>
+          <video
+            controls
+            playsInline
+            preload="none"
+            poster={c.demo.poster}
+            width={c.demo.width}
+            height={c.demo.height}
+          >
+            <source src={c.demo.src} type="video/mp4" />
+          </video>
+        </section>
+      )}
 
       <div className="case__shots">{c.images.map((im, i) => shot(im, i))}</div>
 

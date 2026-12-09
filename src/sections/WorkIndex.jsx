@@ -109,9 +109,8 @@ export default function WorkIndex() {
       <header className="work__head">
         <h2>Work</h2>
         <p data-lines>
-          Side A: web apps and platforms for healthcare, legal and retail teams. Side B: fifteen Shopify stores, delivered
-          through my studio, The Hive Digital. Side C: websites and mobile apps from the studio, most of them concept
-          builds.
+          Side A: web apps and platforms for healthcare, legal and retail teams. Side B: fifteen Shopify stores, built end
+          to end. Side C: websites and mobile apps, most of them concept builds.
         </p>
       </header>
 
