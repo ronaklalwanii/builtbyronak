@@ -143,7 +143,7 @@ export default function Case({ slug }) {
                   <dt>Live</dt>
                   <dd className="credits__links">
                     <a href={c.live} target="_blank" rel="noopener noreferrer">
-                      Visit the {isStore ? 'store' : 'site'} <span aria-hidden="true">↗</span>
+                      {c.liveLabel || `Visit the ${isStore ? 'store' : 'site'}`} <span aria-hidden="true">↗</span>
                     </a>
                   </dd>
                 </>

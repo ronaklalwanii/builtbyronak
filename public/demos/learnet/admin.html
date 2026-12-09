@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Learnet · Institute console prototype</title>
+<link rel="icon" href="favicon.svg">
+<style>
+@font-face{font-family:Bricolage;src:url(fonts/bricolage.woff2) format('woff2');font-weight:200 800}
+@font-face{font-family:Instrument;font-style:italic;src:url(fonts/instrument-italic.woff2) format('woff2')}
+@font-face{font-family:Inter;src:url(fonts/inter.woff2) format('woff2');font-weight:100 900}
+:root{--ink:#14111F;--ink-2:#221E33;--paper:#F3EEE4;--paper-2:#EAE3D6;--card:#FFFCF6;--lime:#D4F75A;--violet:#6B4EFF;--coral:#FF7A59;--sky:#7CC7FF;--muted:#6E6880;--line:rgba(20,17,31,.09);--ease:cubic-bezier(.22,1,.36,1)}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{font-family:Inter,system-ui,sans-serif;background:var(--paper);color:var(--ink);-webkit-font-smoothing:antialiased;font-size:14px;display:grid;grid-template-columns:248px 1fr;height:100vh;overflow:hidden}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;padding:0}
+aside{background:var(--ink);color:#D6D0E5;padding:26px 16px;display:flex;flex-direction:column;gap:4px}
+.logo{display:flex;align-items:center;gap:9px;font:700 22px/1 Bricolage;letter-spacing:-.04em;color:#fff;padding:0 10px 26px}
+.logo i{width:24px;height:24px;border-radius:8px;background:var(--lime);position:relative;display:block}
+.logo i::after{content:'';position:absolute;right:4px;top:4px;width:7px;height:7px;border-radius:50%;background:var(--ink)}
+.logo small{font:500 11px Inter;color:#7E7891;letter-spacing:.04em;margin-left:2px}
+aside button{display:flex;align-items:center;gap:12px;padding:11px 12px;border-radius:12px;font-weight:500;text-align:left;transition:all .2s}
+aside button:hover{background:rgba(255,255,255,.05);color:#fff}
+aside button.on{background:var(--lime);color:var(--ink)}
+aside .sp{flex:1}
+aside .me{display:flex;gap:10px;align-items:center;padding:12px;border-radius:14px;background:var(--ink-2)}
+.ic{width:18px;height:18px;flex:none}
+main{overflow-y:auto;padding:30px 36px 60px}
+.page{animation:up .6s var(--ease) both}
+@keyframes up{from{opacity:0;transform:translateY(14px)}}
+.head{display:flex;align-items:flex-end;justify-content:space-between;margin-bottom:24px;gap:20px}
+.eyebrow{font:600 11px/1 Inter;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+h1{font:600 40px/1 Bricolage;letter-spacing:-.04em;margin:10px 0 0}
+h1 em,h2 em{font-family:Instrument,serif;font-weight:400}
+h2{font:600 20px/1.1 Bricolage;letter-spacing:-.03em;margin:0}
+.btn{display:inline-flex;align-items:center;gap:8px;height:44px;padding:0 18px;border-radius:14px;font-weight:600;transition:transform .2s}
+.btn:active{transform:scale(.97)}
+.btn.ink{background:var(--ink);color:#fff}.btn.lime{background:var(--lime);color:var(--ink)}.btn.ghost{border:1px solid var(--line);background:var(--card)}
+.grid{display:grid;gap:14px}
+.g4{grid-template-columns:repeat(4,1fr)}.g3{grid-template-columns:2fr 1fr}.g2{grid-template-columns:1fr 1fr}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:20px}
+.card.ink{background:var(--ink);color:#fff;border:0}.card.violet{background:var(--violet);color:#fff;border:0}.card.lime{background:var(--lime);border:0}
+.kpi b{display:block;font:600 34px Bricolage;letter-spacing:-.04em;margin-top:12px}
+.kpi .d{font-size:12px;font-weight:600;color:#3E8E1F}.ink .d,.violet .d{color:var(--lime)}
+.p{color:var(--muted);margin:0;line-height:1.5}.ink .p,.violet .p{color:#B7B1C9}
+.chart{display:flex;align-items:flex-end;gap:8px;height:180px;margin-top:18px}
+.chart div{flex:1;display:flex;flex-direction:column;align-items:center;gap:8px;height:100%;justify-content:flex-end}
+.chart i{width:100%;border-radius:10px 10px 4px 4px;background:var(--paper-2);transform-origin:bottom;animation:grow 1s var(--ease) both}
+.chart i.hl{background:var(--ink)}
+.chart span{font-size:11px;color:var(--muted)}
+@keyframes grow{from{transform:scaleY(0)}}
+table{width:100%;border-collapse:collapse}
+th{font:600 11px Inter;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);text-align:left;padding:10px 12px;border-bottom:1px solid var(--line)}
+td{padding:13px 12px;border-bottom:1px solid var(--line);vertical-align:middle}
+tr:last-child td{border-bottom:0}
+tbody tr{transition:background .2s}tbody tr:hover{background:rgba(20,17,31,.025)}
+.ava{width:34px;height:34px;border-radius:11px;display:inline-grid;place-items:center;font:700 12px Bricolage;background:var(--violet);color:#fff;flex:none}
+.ava.l{background:var(--lime);color:var(--ink)}.ava.c{background:var(--coral)}.ava.s{background:var(--sky);color:var(--ink)}.ava.k{background:var(--ink);color:var(--lime)}
+.who{display:flex;align-items:center;gap:10px}
+.tag{display:inline-flex;align-items:center;gap:5px;font:600 11px/1 Inter;padding:6px 9px;border-radius:8px;background:rgba(20,17,31,.06)}
+.tag.g{background:#E6F7C0;color:#3E6B0F}.tag.r{background:rgba(255,122,89,.15);color:#C2451F}.tag.v{background:rgba(107,78,255,.12);color:var(--violet)}
+.bar{height:6px;border-radius:6px;background:rgba(20,17,31,.08);overflow:hidden;width:120px}
+.bar i{display:block;height:100%;border-radius:6px;background:var(--ink);animation:fill 1s var(--ease) both}
+@keyframes fill{from{width:0}}
+.search{display:flex;align-items:center;gap:10px;height:44px;border-radius:14px;background:var(--card);border:1px solid var(--line);padding:0 14px;color:var(--muted);width:300px}
+.drop{border:2px dashed rgba(20,17,31,.18);border-radius:22px;padding:38px;text-align:center;transition:all .3s;cursor:pointer}
+.drop:hover{border-color:var(--violet);background:rgba(107,78,255,.04)}
+.gen{display:flex;align-items:center;gap:14px;padding:14px;border-radius:16px;background:var(--paper);margin-bottom:8px;animation:up .5s var(--ease) both}
+.gen .n{width:38px;height:38px;border-radius:12px;background:var(--ink);color:var(--lime);display:grid;place-items:center;font:700 13px Bricolage;flex:none}
+.spin{width:18px;height:18px;border-radius:50%;border:2.5px solid var(--paper-2);border-top-color:var(--violet);animation:sp .8s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
+.neo{width:44px;height:44px;border-radius:15px;background:var(--ink);display:grid;place-items:center;position:relative;flex:none;overflow:hidden}
+.neo::before{content:'';position:absolute;width:70%;height:70%;border-radius:50%;background:conic-gradient(var(--lime),#8F7BFF,var(--sky),var(--lime));animation:sp 6s linear infinite;filter:blur(3px)}
+.neo::after{content:'';position:absolute;width:38%;height:38%;border-radius:50%;background:var(--ink)}
+.doubt{display:flex;gap:14px;padding:16px 0;border-top:1px solid var(--line)}
+.doubt:first-child{border-top:0}
+.toast{position:fixed;right:28px;bottom:28px;background:var(--ink);color:#fff;border-radius:16px;padding:14px 18px;animation:toast 2.6s var(--ease) both;z-index:9;display:flex;gap:10px;align-items:center}
+@keyframes toast{0%{transform:translateY(140%)}12%,85%{transform:none}100%{transform:translateY(140%)}}
+.back{position:fixed;top:18px;right:24px;z-index:5;font-size:13px;color:var(--muted);text-decoration:none;font-weight:600}
+.back:hover{color:var(--ink)}
+.heat{display:grid;grid-template-columns:repeat(12,1fr);gap:4px;margin-top:14px}
+.heat i{aspect-ratio:1;border-radius:5px;background:var(--paper-2)}
+.heat i.a{background:#E8F7B5}.heat i.b{background:var(--lime)}.heat i.c{background:#9DC21F}.heat i.d{background:var(--ink)}
+.seg{display:inline-flex;gap:4px;background:var(--paper-2);border-radius:12px;padding:4px}
+.seg button{height:32px;padding:0 12px;border-radius:9px;font-size:13px;font-weight:600;color:var(--muted)}
+.seg button.on{background:var(--card);color:var(--ink);box-shadow:0 2px 6px rgba(0,0,0,.06)}
+</style>
+</head>
+<body>
+<a class="back" href="index.html">← Back to the app</a>
+<aside id="side"></aside>
+<main id="main"></main>
+<script>
+const I = {
+  home: '<path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>',
+  users: '<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c1-3.5 3.5-5 6.5-5s5.5 1.5 6.5 5M16 4.5a3.5 3.5 0 0 1 0 7M18 15c2 .6 3 2 3.5 5"/>',
+  book: '<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2zM4 5v16"/>',
+  spark: '<path d="M12 3c.5 4.5 2.5 6.5 7 7-4.5.5-6.5 2.5-7 7-.5-4.5-2.5-6.5-7-7 4.5-.5 6.5-2.5 7-7z"/>',
+  live: '<circle cx="12" cy="12" r="3"/><path d="M6.3 6.3a8 8 0 0 0 0 11.4M17.7 6.3a8 8 0 0 1 0 11.4"/>',
+  chat: '<path d="M4 5h16v11H9l-5 4z"/>',
+  chart: '<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>',
+  up: '<path d="M12 16V4M6 10l6-6 6 6M4 20h16"/>',
+  plus: '<path d="M12 5v14M5 12h14"/>',
+  search: '<circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/>',
+  check: '<path d="M5 12.5l4.5 4.5L19 7.5"/>',
+  down: '<path d="M12 4v12M6 11l6 6 6-6M4 21h16"/>',
+}
+const ic = (n) => `<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${I[n]}</svg>`
+const toast = (t) => { const d = document.createElement('div'); d.className = 'toast'; d.innerHTML = ic('check') + t; document.body.appendChild(d); setTimeout(() => d.remove(), 2700) }
+const PAGES = [['overview', 'Overview', 'home'], ['learners', 'Learners', 'users'], ['courses', 'Courses', 'book'], ['builder', 'AI lesson builder', 'spark'], ['doubts', 'Doubts inbox', 'chat'], ['live', 'Live classes', 'live'], ['reports', 'Reports', 'chart']]
+const LEARNERS = [
+  ['AS', 'Ananya Sarkar', 'Class 10 · WBBSE', 'Algebra', 68, '12 days', 'g', 'On track', 'l'],
+  ['RB', 'Rohan Banerjee', 'Class 10 · CBSE', 'Physics: Light', 54, '9 days', 'g', 'On track', ''],
+  ['PM', 'Priya Mondal', 'Job skills', 'Spoken English', 81, '21 days', 'g', 'Ahead', 'c'],
+  ['KD', 'Kabir Dutta', 'Class 12 · ISC', 'Calculus', 22, '0 days', 'r', 'Needs a nudge', 's'],
+  ['SM', 'Sneha Majumder', 'Job skills', 'Excel for office jobs', 47, '4 days', 'v', 'Steady', 'k'],
+  ['AR', 'Arjun Roy', 'Class 10 · WBBSE', 'Algebra', 35, '2 days', 'v', 'Steady', ''],
+  ['TD', 'Tania Das', 'Job skills', 'Interview skills', 12, '0 days', 'r', 'Needs a nudge', 'c'],
+]
+const P = {}
+P.overview = () => `<div class="head"><div><span class="eyebrow">Tuesday, 9 December</span><h1>Good morning, <em>team</em></h1></div><div style="display:flex;gap:10px"><button class="btn ghost" onclick="toast('Report exported as PDF')">${ic('down')} Export</button><button class="btn ink" onclick="go('builder')">${ic('plus')} New course</button></div></div>
+<div class="grid g4">${[['Active learners', '4,812', '+12% this month', 'ink'], ['Lessons watched today', '9,340', '+8% vs last Tue', ''], ['AI doubts solved', '1,276', '94% no faculty needed', 'violet'], ['Course completion', '61%', '+5 pts this term', '']].map(([l, v, d, c]) => `<div class="card kpi ${c}"><span class="eyebrow" style="${c ? 'color:#B7B1C9' : ''}">${l}</span><b>${v}</b><span class="d">${d}</span></div>`).join('')}</div>
+<div class="grid g3" style="margin-top:14px">
+  <div class="card"><div style="display:flex;justify-content:space-between;align-items:center"><h2>Learning <em>minutes</em> this week</h2><div class="seg"><button class="on">Week</button><button>Month</button><button>Term</button></div></div>
+    <div class="chart">${[['Mon', 62], ['Tue', 78], ['Wed', 70], ['Thu', 88], ['Fri', 64], ['Sat', 96], ['Sun', 84]].map(([d, h], i) => `<div><i class="${i === 5 ? 'hl' : ''}" style="height:${h}%;animation-delay:${i * 0.06}s"></i><span>${d}</span></div>`).join('')}</div></div>
+  <div class="card ink"><div style="display:flex;gap:12px;align-items:center"><span class="neo"></span><h2 style="color:#fff">AI <em>insights</em></h2></div>
+    ${['Class 10 learners get stuck on ray diagrams. 214 doubts this week. Add a visual lesson?', '38 learners haven’t opened the app in 5 days. Send a WhatsApp nudge?', 'Spoken English quiz scores are up 14% since voice practice launched.'].map((t) => `<p class="p" style="margin-top:14px;padding-top:14px;border-top:1px solid rgba(255,255,255,.1);font-size:13.5px">${t}</p>`).join('')}
+    <button class="btn lime" style="margin-top:16px;height:40px" onclick="toast('Nudge scheduled for 38 learners')">Send nudge</button></div>
+</div>
+<div class="card" style="margin-top:14px"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px"><h2>Learners to <em>watch</em></h2><button class="btn ghost" style="height:36px" onclick="go('learners')">See all</button></div>${table(LEARNERS.slice(0, 4))}</div>`
+const table = (rows) => `<table><thead><tr><th>Learner</th><th>Track</th><th>Current course</th><th>Progress</th><th>Streak</th><th>Status</th></tr></thead><tbody>${rows.map(([a, n, t, c, p, s, k, st, av]) => `<tr><td><div class="who"><span class="ava ${av}">${a}</span><b>${n}</b></div></td><td class="p">${t}</td><td>${c}</td><td><div style="display:flex;align-items:center;gap:10px"><div class="bar"><i style="width:${p}%"></i></div><span class="p" style="font-size:12px">${p}%</span></div></td><td>${s}</td><td><span class="tag ${k}">${st}</span></td></tr>`).join('')}</tbody></table>`
+P.learners = () => `<div class="head"><div><span class="eyebrow">4,812 active</span><h1>Learners</h1></div><div style="display:flex;gap:10px"><div class="search">${ic('search')} Search by name, class or phone</div><button class="btn ink" onclick="toast('Invite link copied')">${ic('plus')} Invite learners</button></div></div>
+<div style="display:flex;gap:8px;margin-bottom:14px">${['All', 'Class 10', 'Class 12', 'Job skills', 'Needs a nudge'].map((c, i) => `<button class="btn ${i === 0 ? 'ink' : 'ghost'}" style="height:36px;font-size:13px" onclick="this.parentNode.querySelectorAll('button').forEach(b=>b.className='btn ghost');this.className='btn ink'">${c}</button>`).join('')}</div>
+<div class="card">${table(LEARNERS)}</div>`
+const COURSES = [['Spoken English for work', 'Career skills', 12, '3,204', 4.8, '#6B4EFF', 'Aa', '#D4F75A'], ['Class 10 Maths: Algebra', 'School', 14, '5,610', 4.9, '#D4F75A', 'x²', '#14111F'], ['Digital marketing basics', 'Career skills', 10, '1,920', 4.7, '#FF7A59', '↗', '#14111F'], ['Excel for office jobs', 'Career skills', 9, '4,105', 4.8, '#14111F', 'fx', '#D4F75A'], ['Class 10 Physics: Light', 'School', 8, '2,710', 4.8, '#7CC7FF', '◐', '#14111F'], ['Crack your first interview', 'Career skills', 7, '2,230', 4.9, '#EAE3D6', '“', '#6B4EFF']]
+P.courses = () => `<div class="head"><div><span class="eyebrow">6 published · 2 drafts</span><h1>Courses</h1></div><button class="btn ink" onclick="go('builder')">${ic('spark')} Build with AI</button></div>
+<div class="grid" style="grid-template-columns:repeat(3,1fr)">${COURSES.map(([t, c, m, l, r, bg, big, fg], i) => `<div class="card" style="padding:0;overflow:hidden;animation:up .6s ${i * 0.05}s var(--ease) both"><div style="height:130px;background:${bg};color:${fg};position:relative;overflow:hidden"><span style="position:absolute;right:-4px;bottom:-26px;font:700 120px/1 Bricolage;letter-spacing:-.06em">${big}</span><span class="tag" style="position:absolute;left:14px;top:14px;background:rgba(255,255,255,.3);color:${fg}">${c}</span></div><div style="padding:16px"><h2 style="font-size:17px">${t}</h2><p class="p" style="font-size:13px;margin-top:8px">${m} modules · ${l} learners · ★ ${r}</p><div style="display:flex;gap:8px;margin-top:14px"><button class="btn ghost" style="height:36px;font-size:13px" onclick="toast('Opening editor')">Edit</button><button class="btn ghost" style="height:36px;font-size:13px" onclick="go('reports')">Analytics</button></div></div></div>`).join('')}</div>`
+P.builder = () => `<div class="head"><div><span class="eyebrow">AI lesson builder</span><h1>Syllabus in, <em>lessons out</em></h1></div></div>
+<div class="grid g2">
+  <div class="card"><h2>1. Upload a syllabus</h2><p class="p" style="margin-top:6px">PDF, Word or a photo of the contents page. Board syllabi are recognised automatically.</p>
+    <div class="drop" style="margin-top:16px" onclick="build()"><div style="width:54px;height:54px;border-radius:18px;background:var(--lime);display:grid;place-items:center;margin:0 auto 12px">${ic('up')}</div><b>Drop a file or click to use the sample</b><p class="p" style="font-size:13px;margin-top:4px">WBBSE Class 10 Physical Science, Chapter 5: Light</p></div>
+    <h2 style="margin-top:22px">2. Choose the teacher</h2>
+    <div style="display:flex;gap:10px;margin-top:12px">${[['Video avatar', 'Lifelike AI teacher on screen'], ['Voice only', 'Lighter, works on 2G'], ['Faculty recorded', 'Your own teachers']].map(([t, s], i) => `<button class="card" style="flex:1;text-align:left;padding:14px;${i === 0 ? 'border:1.5px solid var(--ink)' : ''}" onclick="this.parentNode.querySelectorAll('.card').forEach(b=>b.style.border='1px solid var(--line)');this.style.border='1.5px solid var(--ink)'"><b style="font-size:13.5px">${t}</b><p class="p" style="font-size:12px;margin-top:3px">${s}</p></button>`).join('')}</div>
+    <h2 style="margin-top:22px">3. Languages</h2>
+    <div style="display:flex;gap:8px;margin-top:12px">${['English', 'বাংলা', 'हिन्दी'].map((l) => `<span class="tag g" style="height:32px;padding:0 12px">${ic('check')} ${l}</span>`).join('')}</div>
+  </div>
+  <div class="card ink" id="out"><div style="display:flex;gap:12px;align-items:center"><span class="neo"></span><div><h2 style="color:#fff">Generated <em>course</em></h2><p class="p" style="font-size:13px">Upload a syllabus to see the lesson plan appear here.</p></div></div></div>
+</div>`
+window.build = () => {
+  const o = document.getElementById('out')
+  const mods = ['Reflection of light and the laws', 'Plane and spherical mirrors', 'Refraction and Snell’s law', 'Lenses: convex and concave', 'Ray diagrams, step by step', 'Power of a lens', 'The human eye and defects', 'Board-style questions']
+  o.innerHTML = `<div style="display:flex;gap:12px;align-items:center;margin-bottom:16px"><span class="neo"></span><div><h2 style="color:#fff">Reading the <em>syllabus…</em></h2><p class="p" style="font-size:13px">Chapter 5: Light · 8 topics found</p></div></div><div id="gl"></div>`
+  const gl = document.getElementById('gl'); let i = 0
+  const tick = () => {
+    if (i >= mods.length) { o.insertAdjacentHTML('beforeend', `<div style="display:flex;gap:10px;margin-top:16px"><button class="btn lime" onclick="toast('Course saved as draft')">Save as draft</button><button class="btn" style="color:#fff;border:1px solid rgba(255,255,255,.2)" onclick="toast('Sent to faculty for review')">Send for faculty review</button></div>`); o.querySelector('h2').innerHTML = 'Course <em>ready</em>'; return }
+    gl.insertAdjacentHTML('beforeend', `<div class="gen" style="background:#221E33;color:#fff"><span class="n">${String(i + 1).padStart(2, '0')}</span><span style="flex:1"><b>${mods[i]}</b><div class="p" style="font-size:12px">${6 + (i * 2) % 5} min video · 5 quiz questions · EN/বাং/हिं</div></span>${ic('check')}</div>`)
+    i++; setTimeout(tick, 380)
+  }
+  setTimeout(tick, 700)
+}
+P.doubts = () => `<div class="head"><div><span class="eyebrow">AI answered 94% this week</span><h1>Doubts <em>inbox</em></h1></div><div class="seg"><button class="on">Needs review · 6</button><button>All</button></div></div>
+<div class="card">${[['AS', 'Ananya Sarkar', 'Class 10 · Algebra', 'Why does the quadratic formula have ± in it?', 'Because a square root has two values. √25 is both 5 and −5, so the formula gives one root for + and one for −.', 'l'], ['KD', 'Kabir Dutta', 'Class 12 · Calculus', 'Is the derivative of |x| at 0 equal to 0?', 'No. |x| has a sharp corner at 0, so the left and right slopes (−1 and 1) differ and the derivative does not exist there.', 's'], ['PM', 'Priya Mondal', 'Spoken English', 'Is “I am having 2 years experience” correct?', 'Say “I have 2 years of experience”. “Have” for possession is not used in the continuous form.', 'c']].map(([a, n, c, q, ans, av]) => `<div class="doubt"><span class="ava ${av}">${a}</span><div style="flex:1"><div style="display:flex;gap:8px;align-items:center"><b>${n}</b><span class="tag v">${c}</span><span class="p" style="font-size:12px;margin-left:auto">2h ago</span></div><p style="margin:8px 0 0;font-weight:500">${q}</p><div style="display:flex;gap:10px;margin-top:10px;padding:12px;border-radius:14px;background:var(--paper)"><span class="neo" style="width:30px;height:30px;border-radius:10px"></span><p class="p" style="font-size:13.5px;color:var(--ink)">${ans}</p></div><div style="display:flex;gap:8px;margin-top:10px"><button class="btn lime" style="height:34px;font-size:13px" onclick="this.closest('.doubt').style.opacity=.4;toast('Answer approved')">${ic('check')} Approve</button><button class="btn ghost" style="height:34px;font-size:13px" onclick="toast('Opening editor')">Edit answer</button></div></div></div>`).join('')}</div>`
+P.live = () => `<div class="head"><div><span class="eyebrow">This week</span><h1>Live <em>classes</em></h1></div><button class="btn ink" onclick="toast('Class scheduled. Learners notified')">${ic('plus')} Schedule a class</button></div>
+<div class="grid g3"><div class="card">${[['Today 6:00 PM', 'Mock interview workshop', 'Learnet faculty', '214 registered', 'LIVE SOON'], ['Wed 5:00 PM', 'Light and lenses doubt clinic', 'Moumita Paul', '388 registered', ''], ['Thu 7:00 PM', 'Excel: Pivot tables from scratch', 'Sourav Basu', '162 registered', ''], ['Sat 11:00 AM', 'Group discussion practice', 'Tanushree Ghosh', '97 registered', '']].map(([w, t, f, r, s]) => `<div class="doubt"><div style="width:110px;font-weight:600">${w}</div><div style="flex:1"><b>${t}</b><p class="p" style="font-size:13px">${f} · ${r}</p></div>${s ? `<span class="tag r">${s}</span>` : '<button class="btn ghost" style="height:34px;font-size:13px">Edit</button>'}</div>`).join('')}</div>
+<div class="card violet"><h2 style="color:#fff">After every class</h2><p class="p" style="margin-top:10px;color:#E0DAFF">The recording, an AI summary, key moments and 5 practice questions are added to the course automatically.</p><div style="margin-top:18px;padding:14px;border-radius:16px;background:rgba(255,255,255,.12);font-size:13px;line-height:1.5">Last class: <b>Algebra revision</b><br>Summary ready · 6 key moments · 412 views</div></div></div>`
+P.reports = () => `<div class="head"><div><span class="eyebrow">Term 2 · Oct to Dec</span><h1>Reports</h1></div><div style="display:flex;gap:10px"><button class="btn ghost" onclick="toast('Parent reports sent on WhatsApp')">Send parent reports</button><button class="btn ink" onclick="toast('Exported to Excel')">${ic('down')} Export</button></div></div>
+<div class="grid g2"><div class="card"><h2>Daily <em>activity</em></h2><p class="p" style="font-size:13px">Learners active per day, last 12 weeks</p><div class="heat">${Array.from({ length: 84 }, (_, i) => `<i class="${'abcdabcbcdddcbabcdcd'[(i * 7) % 20]}"></i>`).join('')}</div></div>
+<div class="card"><h2>Average quiz <em>score</em> by course</h2>${[['Algebra', 78], ['Spoken English', 71], ['Excel', 74], ['Physics: Light', 58], ['Interview skills', 66]].map(([c, v]) => `<div style="display:flex;align-items:center;gap:12px;margin-top:14px"><span style="width:130px;font-weight:500">${c}</span><div class="bar" style="flex:1;width:auto;height:10px"><i style="width:${v}%;${v < 60 ? 'background:var(--coral)' : ''}"></i></div><b style="width:40px;text-align:right">${v}%</b></div>`).join('')}</div></div>
+<div class="card lime" style="margin-top:14px;display:flex;align-items:center;gap:16px"><span class="neo"></span><p style="margin:0;flex:1;font-weight:500">Physics: Light is the only course below 60%. Learners who watched the ray-diagram lesson scored 21 points higher. Make it required?</p><button class="btn ink" onclick="toast('Lesson made required')">Make required</button></div>`
+
+const side = document.getElementById('side'), main = document.getElementById('main')
+window.go = (p) => {
+  side.innerHTML = `<div class="logo"><i></i>learnet<small>console</small></div>${PAGES.map(([k, l, i]) => `<button class="${k === p ? 'on' : ''}" onclick="go('${k}')">${ic(i)} ${l}</button>`).join('')}<div class="sp"></div><div class="me"><span class="ava l">AD</span><div><b style="color:#fff;font-size:13px">Admin</b><div style="font-size:11px;color:#7E7891">Learnet team</div></div></div>`
+  main.innerHTML = `<div class="page">${P[p]()}</div>`; main.scrollTop = 0; history.replaceState(null, '', '#' + p)
+}
+go((location.hash.slice(1) in P) ? location.hash.slice(1) : 'overview')
+</script>
+</body>
+</html>

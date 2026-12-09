@@ -128,6 +128,7 @@ const studio = STUDIO_BUILDS.map((p) => {
     href: `/work/${p.slug}`,
     role: p.role,
     live: p.live || '',
+    liveLabel: p.liveLabel || '',
     demo: p.demo || null,
     tracks: p.tracks,
     study: { problem: p.problem, built: p.summary, outcome: p.outcome },
